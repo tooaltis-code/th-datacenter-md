@@ -1,2 +1,1 @@
-# th-datacenter-md
-Data Center Thailand — ศูนย์ข้อมูลประเทศไทย
+https://huggingface.co/datasets/uisp/tripitaka-siamrath
